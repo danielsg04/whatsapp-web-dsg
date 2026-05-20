@@ -1,0 +1,139 @@
+/* Estilos del panel izquierdo (lista de chats) */
+
+.sidebar {
+  min-width: 20%;
+  display: flex;
+  flex-direction: column;
+  border-right: 1px solid #2a3942;
+  background: #111b21;
+  height: 100%;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  padding: 14px 16px;
+  background: #202c33;
+}
+
+.titulo {
+  font-size: 18px;
+  font-weight: 600;
+  color: #e9edef;
+}
+
+.busquedaWrapper {
+  margin-right: 30px;
+  padding: 8px 12px;
+  background: #111b21;
+}
+
+.inputBusqueda {
+  width: 100%;
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: none;
+  font-size: 13px;
+  background: #202c33;
+  color: #e9edef;
+  border: none;
+  outline: none;
+}
+
+.inputBusqueda::placeholder {
+  color: #8696a0;
+}
+
+.listaChats {
+  overflow-y: auto;
+  flex: 1;
+}
+
+/* Cada fila de chat */
+.chatItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  cursor: pointer;
+  border-bottom: 1px solid #2a3942;
+}
+
+.chatItem:hover {
+  background: #202c33;
+}
+
+.chatItem.activo {
+  background: #2a3942;
+}
+
+.foto-perfil {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+
+  font-size: 15px;
+  font-weight: 600;
+  color: #fff;
+}
+
+.info-izquierda {
+  flex: 1;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.nombre {
+  font-size: 14px;
+  font-weight: 500;
+  color: #e9edef;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mensaje-inferior {
+  font-size: 12px;
+  color: #8696a0;
+  white-space: nowrap; /* no salta de línea */
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.info-derecha {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 5px;
+}
+
+.hora {
+  font-size: 11px;
+  color: #8696a0;
+}
+
+.iconoNoLeido {
+  background: #25d366;
+  color: #111b21;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  font-size: 10px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sinResultados {
+  text-align: center;
+  padding: 20px;
+  color: #8696a0;
+  font-size: 13px;
+}

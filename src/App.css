@@ -1,0 +1,9 @@
+body {
+  height: 100vh;
+  margin: 0;
+}
+
+.appWrapper {
+  display: flex;
+  height: 100vh;
+}
